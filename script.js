@@ -1,36 +1,12 @@
-let displayValue = '';
-let isNegative = false;
-
-function appendToDisplay(value) {
-  displayValue += value;
-  document.getElementById('result').value = displayValue;
-}
-
-function clearDisplay() {
-  displayValue = '';
-  isNegative = false;
-  document.getElementById('result').value = '';
-}
-
-function deleteLastDigit() {
-  displayValue = displayValue.slice(0, -1);
-  document.getElementById('result').value = displayValue;
-}
-
-function toggleSign() {
-  isNegative = !isNegative;
-  displayValue = (isNegative ? '-' : '') + displayValue.replace(/^-/, '');
-  document.getElementById('result').value = displayValue;
-}
-
-function calculateResult() {
-  try {
-    const result = eval(displayValue);
-    displayValue = result.toString();
-    isNegative = false;
-    document.getElementById('result').value = displayValue;
-  } catch (error) {
-    displayValue = 'Error';
-    document.getElementById('result').value = displayValue;
-  }
-}
+const movies = [
+  { title: "Big Buck Bunny", poster: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/800px-Big_buck_bunny_poster_big.jpg", video: "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4" },
+  { title: "Elephants Dream", poster: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Elephants_Dream_s5_both.jpg/800px-Elephants_Dream_s5_both.jpg", video: "https://test-videos.co.uk/vids/jellyfish/mp4/h264/1080/Jellyfish_1080_10s_1MB.mp4" }
+];
+const grid = document.getElementById('movie-grid');
+movies.forEach(movie => {
+  const card = document.createElement('div');
+  card.className = 'movie-card';
+  card.innerHTML = `<img src="${movie.poster}" alt="${movie.title}"><h3>${movie.title}</h3>`;
+  card.onclick = () => window.open(movie.video, '_blank');
+  grid.appendChild(card);
+});
