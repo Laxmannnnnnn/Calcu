@@ -1,0 +1,3 @@
+## 2024-05-24 - Accessible Calculator Displays
+**Learning:** Using `disabled` on a calculator display input prevents screen readers from focusing and reading it. Changing it to `readonly` makes it focusable while still preventing manual text entry. Additionally, icon-only buttons (like C, ←, ±, %, /, *, -, +, =) require descriptive `aria-label`s for screen reader users to understand their function.
+**Action:** Always prefer `readonly` over `disabled` for form fields that display critical information (like results) but shouldn't be edited directly. Ensure all icon or symbol-only interactive elements have clear `aria-label` attributes.
