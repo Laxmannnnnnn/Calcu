@@ -1,0 +1,3 @@
+## 2024-03-20 - Calculator Display Output Input Accessibility
+**Learning:** `disabled` input fields are skipped by screen readers and cannot receive focus. For calculator displays and similar visual output fields using `<input>`, this makes them completely inaccessible to keyboard and screen reader users.
+**Action:** Use `readonly` instead of `disabled` for output-only inputs, and always provide an `aria-label` to ensure the value can be focused and read by assistive technologies while still preventing user edits.
