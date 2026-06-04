@@ -1,0 +1,3 @@
+## 2024-06-04 - Screen Reader Compatibility for Calculators
+**Learning:** Using `disabled` on result inputs prevents screen readers from accessing and announcing the content and disables keyboard focus.
+**Action:** Use `readonly` instead of `disabled` for inputs that display results to maintain focusability and accessibility, and ensure all icon/symbol buttons have explicit `aria-label`s for clear announcements.
