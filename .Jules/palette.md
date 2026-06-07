@@ -1,0 +1,3 @@
+## 2024-05-18 - Accessible Calculator Displays and Symbol Buttons
+**Learning:** Calculator displays often use `disabled` inputs to prevent direct typing, but this completely hides the calculated result from screen readers. Furthermore, math symbols like `*` or `±` and functional symbols like `C` or `←` are often mispronounced or ignored by screen readers without explicit ARIA labels.
+**Action:** Use `readonly` instead of `disabled` for display inputs and add an `aria-label`. Always provide explicit `aria-label` attributes for icon-only or symbol-only buttons to ensure their function is clearly conveyed to assistive technologies.
