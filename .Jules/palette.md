@@ -1,0 +1,3 @@
+## 2026-06-08 - Accessible Display and Icon Buttons
+**Learning:** Using `disabled` on input fields meant for displaying results prevents users from selecting and copying the value, causing frustration. Icon-only buttons (like C, ←, ±) are completely opaque to screen readers without proper labeling.
+**Action:** Always use `readonly` instead of `disabled` for result display inputs so the text remains selectable. Ensure every icon-only button has an explicit `aria-label` describing its function.
