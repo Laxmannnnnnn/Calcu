@@ -10,12 +10,12 @@
 <body>
   <div class="calculator">
     <div class="display">
-      <input type="text" id="result" disabled>
+      <input type="text" id="result" aria-label="Calculator display" readonly>
     </div>
     <div class="buttons">
-      <button class="btn btn-dark" onclick="clearDisplay()">C</button>
-      <button class="btn btn-dark" onclick="deleteLastDigit()">←</button>
-      <button class="btn btn-dark" onclick="toggleSign()">±</button>
+      <button class="btn btn-dark" aria-label="Clear display" onclick="clearDisplay()">C</button>
+      <button class="btn btn-dark" aria-label="Backspace" onclick="deleteLastDigit()">←</button>
+      <button class="btn btn-dark" aria-label="Toggle sign" onclick="toggleSign()">±</button>
       <button class="btn btn-primary operator" onclick="appendToDisplay('%')">%</button>
       <button class="btn btn-primary" onclick="appendToDisplay('7')">7</button>
       <button class="btn btn-primary" onclick="appendToDisplay('8')">8</button>
