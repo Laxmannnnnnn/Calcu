@@ -1,0 +1,3 @@
+## 2024-03-21 - Readonly Calculator Display
+**Learning:** Using `disabled` on calculator displays prevents users from focusing the input or copying the result value. This creates an unnecessary friction point where users might want to paste the answer elsewhere.
+**Action:** Use `readonly` instead of `disabled` for calculated outputs. This prevents direct typing while keeping the content accessible to screen readers, selectable, and copyable. Combine with an appropriate `aria-label`.
