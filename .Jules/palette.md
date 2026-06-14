@@ -1,0 +1,3 @@
+## 2026-06-14 - Calculator App Accessibility Fixes
+**Learning:** Icon-only buttons (like C, ←, ±) are completely invisible to screen readers without ARIA labels, and calculator displays using `disabled` input fields block both interaction AND screen reader announcements of the result.
+**Action:** Always prefer `readonly` over `disabled` for inputs that display calculated results so they remain accessible and selectable. Always ensure all icon-only buttons receive an `aria-label` attribute describing their function, and verify `:focus-visible` styles are set for keyboard users.
