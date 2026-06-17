@@ -1,0 +1,3 @@
+## 2024-05-18 - Making Inputs Readable and Symbols Accessible
+**Learning:** Using `disabled` on form inputs prevents them from receiving focus, making them invisible to screen readers navigating via the keyboard. Additionally, icon/symbol-only buttons require descriptive `aria-label`s for screen reader comprehension, and all interactive elements require distinct `:focus-visible` styles for sighted keyboard users.
+**Action:** When a display field needs to be read-only but focusable, use the `readonly` attribute instead of `disabled`. Always provide `aria-label` attributes to inputs and icon-only buttons, and ensure proper `focus-visible` styles are included in CSS.
