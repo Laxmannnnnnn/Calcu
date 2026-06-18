@@ -1,0 +1,3 @@
+## 2024-05-17 - Calculator Display Accessibility
+**Learning:** Screen readers cannot focus on or read `<input>` elements that have the `disabled` attribute. For static displays where the user does not type but still needs to review the output, using `readonly` instead makes the value accessible to assistive technology while still preventing manual editing.
+**Action:** When creating text displays (like calculators, read-only stats, or generated links) that shouldn't be edited but must be readable, use `readonly` combined with an `aria-label` instead of `disabled`.
