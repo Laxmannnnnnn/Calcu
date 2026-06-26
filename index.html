@@ -10,29 +10,29 @@
 <body>
   <div class="calculator">
     <div class="display">
-      <input type="text" id="result" disabled>
+      <input type="text" id="result" readonly aria-label="Calculator result">
     </div>
     <div class="buttons">
-      <button class="btn btn-dark" onclick="clearDisplay()">C</button>
-      <button class="btn btn-dark" onclick="deleteLastDigit()">←</button>
-      <button class="btn btn-dark" onclick="toggleSign()">±</button>
-      <button class="btn btn-primary operator" onclick="appendToDisplay('%')">%</button>
+      <button class="btn btn-dark" onclick="clearDisplay()" aria-label="Clear display">C</button>
+      <button class="btn btn-dark" onclick="deleteLastDigit()" aria-label="Delete last digit">←</button>
+      <button class="btn btn-dark" onclick="toggleSign()" aria-label="Toggle sign">±</button>
+      <button class="btn btn-primary operator" onclick="appendToDisplay('%')" aria-label="Modulo">%</button>
       <button class="btn btn-primary" onclick="appendToDisplay('7')">7</button>
       <button class="btn btn-primary" onclick="appendToDisplay('8')">8</button>
       <button class="btn btn-primary" onclick="appendToDisplay('9')">9</button>
-      <button class="btn btn-primary operator" onclick="appendToDisplay('/')">/</button>
+      <button class="btn btn-primary operator" onclick="appendToDisplay('/')" aria-label="Divide">/</button>
       <button class="btn btn-primary" onclick="appendToDisplay('4')">4</button>
       <button class="btn btn-primary" onclick="appendToDisplay('5')">5</button>
       <button class="btn btn-primary" onclick="appendToDisplay('6')">6</button>
-      <button class="btn btn-primary operator" onclick="appendToDisplay('*')">*</button>
+      <button class="btn btn-primary operator" onclick="appendToDisplay('*')" aria-label="Multiply">*</button>
       <button class="btn btn-primary" onclick="appendToDisplay('1')">1</button>
       <button class="btn btn-primary" onclick="appendToDisplay('2')">2</button>
       <button class="btn btn-primary" onclick="appendToDisplay('3')">3</button>
-      <button class="btn btn-primary operator" onclick="appendToDisplay('-')">-</button>
+      <button class="btn btn-primary operator" onclick="appendToDisplay('-')" aria-label="Subtract">-</button>
       <button class="btn btn-primary" onclick="appendToDisplay('0')">0</button>
       <button class="btn btn-primary" onclick="appendToDisplay('.')">.</button>
-      <button class="btn btn-success equal" onclick="calculateResult()">=</button>
-      <button class="btn btn-primary operator" onclick="appendToDisplay('+')">+</button>
+      <button class="btn btn-success equal" onclick="calculateResult()" aria-label="Equals">=</button>
+      <button class="btn btn-primary operator" onclick="appendToDisplay('+')" aria-label="Add">+</button>
     </div>
   </div>
   <script src="script.js"></script>
