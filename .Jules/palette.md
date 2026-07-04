@@ -1,0 +1,4 @@
+
+## 2024-07-04 - Screen Reader Focus and Keyboard Navigation on Custom UI
+**Learning:** Implementing custom buttons and inputs specifically mapped to symbolic characters without native labels often leaves screen readers and keyboard users stranded. Replacing "disabled" with "readonly" keeps the display visible yet uneditable, and utilizing "aria-label" along with ":focus-visible" immediately fixes this widespread discrepancy.
+**Action:** Standardize adding aria labels to icon/symbol-only action buttons and ensure all custom inputs meant for display utilize readonly rather than disabled attributes to preserve screen reader reachability.
