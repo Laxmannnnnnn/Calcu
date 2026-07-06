@@ -1,0 +1,3 @@
+## 2024-05-14 - Accessible Calculator Display and Icons
+**Learning:** `disabled` input fields are generally skipped by screen readers. For displays that users should be able to read but not manually edit (like a calculator result screen), `readonly` is the correct semantic choice to allow focus and dictation. Furthermore, icon-only buttons (like `C`, `←`, `±`) require explicit `aria-label` attributes to be decipherable by assistive technologies.
+**Action:** Always prefer `readonly` over `disabled` for uneditable output fields, and ensure all icon-based interactive elements have descriptive `aria-label`s.
